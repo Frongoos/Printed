@@ -1,5 +1,6 @@
 #include "register_types.h"
-
+#include "testingclass.h"
+#include "level_tile_map.h"
 #include <gdextension_interface.h>
 #include <godot_cpp/core/class_db.hpp>
 #include <godot_cpp/core/defs.hpp>
@@ -15,6 +16,8 @@ void initialize_gdextension_types(ModuleInitializationLevel p_level)
 		return;
 	}
 	GDREGISTER_CLASS(ExampleClass);
+	GDREGISTER_CLASS(testingclass);
+	GDREGISTER_CLASS(level_tile_map);
 }
 
 void uninitialize_gdextension_types(ModuleInitializationLevel p_level) {
