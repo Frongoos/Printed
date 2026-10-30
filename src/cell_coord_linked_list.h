@@ -1,17 +1,12 @@
 #pragma once
-#include <cstdlib>
-//custom data structure for storing coordinates of fluid in the tilegrid, cus im soooo fucking coool
+#include <iostream>
+//linked list with a tail pointer, c++ lists suck imo
 struct cell_coord_node{
 	int x;
 	int y;
-    cell_coord_node * next = NULL;
-};
-struct cell_coord_header{
-	int x;
-	int y;
-    cell_coord_node * next = NULL;
-    cell_coord_node *last = NULL;
+    cell_coord_node * next=nullptr;
 };
 
-cell_coord_node * cell_add_end( cell_coord_header *header);
-
+cell_coord_node * cell_add_end( cell_coord_node **header, cell_coord_node **tail, int x, int y);
+void cell_remove_head(cell_coord_node **header, cell_coord_node ** tail);
+int cell_remove_node(cell_coord_node *previous_node, cell_coord_node ** tail);

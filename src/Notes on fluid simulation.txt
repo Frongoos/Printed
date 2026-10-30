@@ -1,0 +1,21 @@
+Fluid cells will have a "fluid amount" value assigned via their behaviour state, assigning them to their 
+
+above full creates pressure?
+
+above full causes it to spreaed out, e.g if grounded it will create water cells above it or add to the cell above it 
+
+CELL DIFFERENCE TREE
+
+Binary tree?? since searching is needed 
+
+check if the cell is being edited before , if not go to the node and see what type of cell difference is there and determine how to add to it 
+
+ITERATION
+
+For each cell: A response is calculated so add to the cell diference list 
+
+When updating 
+
+Iterate over every update node, update the tile grid data, from the node, 
+
+ok adding and removing coords from the fluid lists is going to be done in the tick and not the update, more convient that way
